@@ -155,8 +155,7 @@
                                                           "description":  "I'm a Postdoctoral Researcher at the Neurological Institute, Cleveland Clinic. My research focuses on large-scale brain network organization in epilepsy using MEG/EEG to identify abnormal functional communities in interictal recordings and understand how epileptogenic networks persist outside seizures. Outside the lab, I enjoy watching movies, exploring new places, and playing table tennis and pickleball.",
                                                           "links":  {
                                                                         "website":  "https://guhanseshadri.github.io/",
-                                                                        "linkedin":  "https://www.linkedin.com/in/guhan-seshadri-n-p-1355505b/",
-                                                                        "orcid":  "https://orcid.org/0000-0002-7506-9104",
+                                                                        "linkedin":  "https://www.linkedin.com/in/guhan-seshadri-n-p-1355505b/",                                                                        
                                                                         "scholar":  "https://scholar.google.com/citations?user=YSBDHyMAAAAJ&hl=en",
                                                                         "github":  "https://github.com/guhanseshadri"
                                                                     }
@@ -545,7 +544,7 @@
                                  },
                                  {
                                      "image":  "assets/sections/photos/8.jpg",
-                                     "alt":  "SPIKE Lab photo"
+                                     "alt":  "IEEE EMBC 2026 conference photo-1"
                                  },
                                  {
                                      "image":  "assets/sections/photos/9.jpg",
@@ -557,7 +556,15 @@
                                  },
                                  {
                                      "image":  "assets/sections/photos/11.jpg",
-                                     "alt":  "NERD presentation"
+                                     "alt":  "IEEE EMBC 2026 conference photo-2"
+                                 },
+                                 {
+                                     "image":  "assets/sections/photos/12.jpg",
+                                     "alt":  "2026 High School Summer Internship- CYCE program-1"
+                                 },
+                                 {
+                                     "image":  "assets/sections/photos/13.jpg",
+                                     "alt":  "2026 High School Summer Internship- CYCE program-2"
                                  }
                              ]
                },
