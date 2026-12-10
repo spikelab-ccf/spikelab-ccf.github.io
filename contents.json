@@ -78,6 +78,13 @@
                  "title":  "News",
                  "items":  [
                      {
+                         "date":  "December 2026",
+                         "category":  "Conference",
+                         "headline":  "PRISM Presented at the ILAE Neurotechnology Pitch Session, AES 2026",
+                         "description":  "**Balu Krishnan, PhD** presented **PRISM (Pretrained Representation of Intracranial SEEG Montages)** — an SEEG foundation model from the Cleveland Clinic Epilepsy Center — at the **ILAE Neurotechnology Section pitch session** during the **American Epilepsy Society (AES) 2026 Annual Meeting** in Denver.",
+                         "url":  "PRISM_AES2026_post.html"
+                     },
+                     {
                          "date":  "July 2026",
                          "category":  "Conference",
                          "headline":  "Hanu Skanda Banappa Presents at IEEE EMBC 2026 in Toronto",
